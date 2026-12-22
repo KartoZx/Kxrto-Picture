@@ -71,30 +71,48 @@
   <main>
 
     <!-- VIDEO HERO -->
-    <section class="video-hero section" id="home">
-
+  
+<section class="video-hero section" id="home">
+  <div class="video-hero-content">
+    <div class="video-hero-text">
       <p class="eyebrow"
-        data-th="ผลงานวิดีโอส่วนตัว / 2026"
-        data-en="PERSONAL VIDEO PORTFOLIO / 2026">
+         data-th="ผลงานวิดีโอส่วนตัว / 2026"
+         data-en="PERSONAL VIDEO PORTFOLIO / 2026">
         ผลงานวิดีโอส่วนตัว / 2026
       </p>
 
       <h1>
         <span data-th="เรื่องราวที่" data-en="Moving">เรื่องราวที่</span><br>
-        <span class="accent"
-          data-th="เคลื่อนไหว."
-          data-en="Stories.">เคลื่อนไหว.</span>
+        <span class="accent" data-th="เคลื่อนไหว." data-en="Stories.">เคลื่อนไหว.</span>
       </h1>
 
       <p class="video-intro"
-        data-th="พื้นที่รวบรวมผลงานวิดีโอ ภาพยนตร์สั้น และเรื่องราวที่ถ่ายทอดผ่านภาพเคลื่อนไหว"
-        data-en="A collection of videos, short films and visual stories captured through moving images.">
+         data-th="พื้นที่รวบรวมผลงานวิดีโอ ภาพยนตร์สั้น และเรื่องราวที่ถ่ายทอดผ่านภาพเคลื่อนไหว"
+         data-en="A collection of videos, short films and visual stories.">
         พื้นที่รวบรวมผลงานวิดีโอ ภาพยนตร์สั้น และเรื่องราวที่ถ่ายทอดผ่านภาพเคลื่อนไหว
       </p>
+    </div>
 
-      <span class="video-year">VIDEO WORKS / 2026</span>
+    <div class="video-preview">
+      <div class="video-preview-frame">
+        <iframe id="hero-video"
+          src="https://www.youtube.com/embed/VIDEO_ID_1?autoplay=1&mute=1&controls=1&playsinline=1&rel=0"
+          title="Video Preview"
+          allow="autoplay; encrypted-media; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
 
-    </section>
+      <div class="video-selector">
+        <button class="video-select active"
+          data-video="VIDEO_ID_1">01</button>
+        <button class="video-select"
+          data-video="VIDEO_ID_2">02</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 
     <!-- VIDEO GALLERY -->
