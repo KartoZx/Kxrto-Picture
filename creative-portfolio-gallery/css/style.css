@@ -410,3 +410,8 @@ img {
     font-size: 13px;
   }
 }
+.nav a.active {
+  opacity: .55;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 4px;
+}
