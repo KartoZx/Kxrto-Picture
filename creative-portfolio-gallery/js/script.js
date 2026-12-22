@@ -44,3 +44,22 @@ document.querySelectorAll(".photo-wrap img").forEach((photo) => {
   photo.addEventListener("contextmenu", (event) => event.preventDefault());
   photo.addEventListener("dragstart", (event) => event.preventDefault());
 });
+
+const heroVideo = document.getElementById("hero-video");
+
+if (heroVideo) {
+  document.querySelectorAll(".video-select").forEach(button => {
+    button.addEventListener("click", () => {
+      const videoId = button.dataset.video;
+
+      heroVideo.src =
+        `https://www.youtube.com/embed/${videoId}?autoplay=1&mute=1&controls=1&playsinline=1&rel=0`;
+
+      document.querySelectorAll(".video-select").forEach(btn => {
+        btn.classList.remove("active");
+      });
+
+      button.classList.add("active");
+    });
+  });
+}
