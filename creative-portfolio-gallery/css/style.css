@@ -24,3 +24,281 @@
   object-fit: contain !important;
   display: block;
 }
+/*เทส*/
+
+/* =================================
+   RESPONSIVE IMPROVEMENTS
+   KXRTOZX PICTURE
+================================= */
+
+/* ป้องกันเนื้อหาล้นหน้าจอ */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Tablet */
+@media (min-width: 761px) and (max-width: 1024px) {
+
+  .site-header {
+    padding: 0 5vw;
+  }
+
+  .section {
+    padding: 85px 7vw;
+  }
+
+  .hero {
+    gap: 5vw;
+    grid-template-columns: 1fr 0.9fr;
+    min-height: 560px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 6vw, 62px);
+  }
+
+  .photo-frame {
+    height: 400px;
+  }
+
+  .floating-note {
+    right: -10px;
+  }
+
+  .about-content {
+    gap: 6vw;
+  }
+
+  .project img {
+    height: 260px;
+  }
+
+  .project-large img {
+    height: 380px;
+  }
+
+  .photo-wrap img {
+    height: 280px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 760px) {
+
+  .site-header {
+    padding: 0 5vw;
+  }
+
+  .brand {
+    font-size: 13px;
+  }
+
+  .section {
+    padding: 65px 6vw;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 55px;
+    padding-bottom: 65px;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 10vw, 64px);
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .photo-frame {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .floating-note {
+    right: 8px;
+    top: 20px;
+    padding: 13px 15px;
+    font-size: 10px;
+  }
+
+  .image-caption {
+    font-size: 8px;
+  }
+
+  .about-content {
+    gap: 22px;
+  }
+
+  .about-lead {
+    font-size: clamp(21px, 5vw, 28px);
+  }
+
+  .work-top {
+    margin-bottom: 30px;
+  }
+
+  .project-grid {
+    gap: 25px 14px;
+  }
+
+  .project img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-large img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .photo-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 12px;
+  }
+
+  .photo-wrap img {
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  .contact h2 {
+    font-size: clamp(38px, 9vw, 60px);
+  }
+
+  .contact-email {
+    font-size: clamp(13px, 3.8vw, 17px);
+    overflow-wrap: anywhere;
+  }
+
+  .social-links {
+    gap: 18px;
+  }
+
+  footer {
+    padding: 22px 6vw;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 430px) {
+
+  .section {
+    padding: 55px 6vw;
+  }
+
+  .site-header {
+    height: 66px;
+  }
+
+  .nav {
+    top: 65px;
+  }
+
+  .language-toggle,
+  .menu-toggle {
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .hero {
+    padding-top: 45px;
+    gap: 32px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-actions {
+    gap: 14px;
+  }
+
+  .photo-gallery {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .photo-wrap img {
+    aspect-ratio: auto;
+    height: auto;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-large {
+    grid-column: auto;
+  }
+
+  .project img,
+  .project-large img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .project-meta h3 {
+    font-size: 15px;
+  }
+
+  .contact h2 {
+    font-size: 40px;
+  }
+
+  .social-links {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* Very Small Screens */
+@media (max-width: 350px) {
+
+  .brand {
+    font-size: 11px;
+  }
+
+  .language-toggle,
+  .menu-toggle {
+    padding: 6px 8px;
+    font-size: 9px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .section {
+    padding-left: 5vw;
+    padding-right: 5vw;
+  }
+
+  .filter-button {
+    padding: 7px 11px;
+    font-size: 9px;
+  }
+}
