@@ -5,56 +5,125 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>KXRTOZX Video | Film & Video Portfolio</title>
+  <title>KXRTOZX Video | Video Portfolio</title>
 
-  <meta name="description" content="KXRTOZX Video Portfolio - Explore cinematic videos, creative films and visual storytelling.">
+  <meta name="description" content="KXRTOZX Video Portfolio - Cinematic films, creative videos and visual storytelling.">
 
-  <link rel="icon" type="image/png" href="https://i.imageupload.app/8c41331118d493602488.png">
+  <meta name="author" content="KXRTOZX">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="icon/icon.png">
+
+  <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-  <!-- Header -->
-  <!-- แนะนำให้คัดลอก Header เดิมจาก index.html มาใส่ตรงนี้
-       แล้วเปลี่ยนเมนู Photography เป็นลิงก์ index.html -->
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="index.html#home">
+      KXRTO<span>Picture</span>
+    </a>
+
+    <button class="menu-toggle"
+      aria-label="Open menu"
+      aria-expanded="false">☰</button>
+
+    <nav class="nav">
+
+      <a href="index.html#home"
+        data-th="หน้าแรก"
+        data-en="Home">หน้าแรก</a>
+
+      <a href="index.html#about"
+        data-th="เกี่ยวกับฉัน"
+        data-en="About">เกี่ยวกับฉัน</a>
+
+      <a href="index.html#work"
+        data-th="ผลงาน"
+        data-en="Work">ผลงาน</a>
+
+      <a href="video.html"
+        class="active"
+        data-th="ผลงานวิดีโอ"
+        data-en="Video">ผลงานวิดีโอ</a>
+
+      <a href="index.html#contact"
+        data-th="ติดต่อ"
+        data-en="Contact">ติดต่อ</a>
+
+    </nav>
+
+    <button class="language-toggle"
+      type="button"
+      aria-label="Switch language">EN</button>
+
+  </header>
+
 
   <main>
 
-    <!-- Hero -->
-    <section class="video-hero section">
+    <!-- VIDEO HERO -->
+    <section class="video-hero section" id="home">
 
-      <p class="eyebrow">KXRTOZX — VIDEO PORTFOLIO</p>
+      <p class="eyebrow"
+        data-th="ผลงานวิดีโอส่วนตัว / 2026"
+        data-en="PERSONAL VIDEO PORTFOLIO / 2026">
+        ผลงานวิดีโอส่วนตัว / 2026
+      </p>
 
       <h1>
-        Moving<br>
-        <span class="accent">Stories.</span>
+        <span data-th="เรื่องราวที่" data-en="Moving">เรื่องราวที่</span><br>
+        <span class="accent"
+          data-th="เคลื่อนไหว."
+          data-en="Stories.">เคลื่อนไหว.</span>
       </h1>
 
-      <p class="video-intro">
-        A collection of visual stories,
-        cinematic moments and creative films.
+      <p class="video-intro"
+        data-th="พื้นที่รวบรวมผลงานวิดีโอ ภาพยนตร์สั้น และเรื่องราวที่ถ่ายทอดผ่านภาพเคลื่อนไหว"
+        data-en="A collection of videos, short films and visual stories captured through moving images.">
+        พื้นที่รวบรวมผลงานวิดีโอ ภาพยนตร์สั้น และเรื่องราวที่ถ่ายทอดผ่านภาพเคลื่อนไหว
       </p>
 
       <span class="video-year">VIDEO WORKS / 2026</span>
 
     </section>
 
-    <!-- Video Gallery -->
-    <section class="video-work section">
+
+    <!-- VIDEO GALLERY -->
+    <section class="video-work section" id="work">
 
       <div class="video-heading">
+
         <div>
-          <p class="eyebrow">SELECTED PROJECTS</p>
-          <h2>Video Works.</h2>
+          <p class="eyebrow">01 — SELECTED PROJECTS</p>
+
+          <h2
+            data-th="ผลงานวิดีโอ"
+            data-en="Video Works.">
+            ผลงานวิดีโอ
+          </h2>
         </div>
 
-        <p class="video-count">CREATIVE / FILM / VISUAL</p>
+        <p class="video-count"
+          data-th="ภาพยนตร์ / วิดีโอ / เรื่องราว"
+          data-en="FILM / VIDEO / STORY">
+          ภาพยนตร์ / วิดีโอ / เรื่องราว
+        </p>
+
       </div>
+
 
       <div class="video-grid">
 
-        <!-- Video 01 -->
+        <!-- VIDEO 01 -->
         <article class="video-card">
 
           <div class="video-frame">
@@ -62,21 +131,30 @@
               src="https://www.youtube.com/embed/VIDEO_ID_1"
               title="Video Project 01"
               loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen>
             </iframe>
           </div>
 
           <div class="project-meta">
             <div>
-              <h3>Project One</h3>
+              <h3
+                data-th="โปรเจกต์วิดีโอ 01"
+                data-en="Video Project 01">
+                โปรเจกต์วิดีโอ 01
+              </h3>
+
               <p>Cinematic · 2026</p>
             </div>
+
             <span>01</span>
           </div>
 
         </article>
 
-        <!-- Video 02 -->
+
+        <!-- VIDEO 02 -->
         <article class="video-card">
 
           <div class="video-frame">
@@ -84,15 +162,23 @@
               src="https://www.youtube.com/embed/VIDEO_ID_2"
               title="Video Project 02"
               loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
               allowfullscreen>
             </iframe>
           </div>
 
           <div class="project-meta">
             <div>
-              <h3>Project Two</h3>
+              <h3
+                data-th="โปรเจกต์วิดีโอ 02"
+                data-en="Video Project 02">
+                โปรเจกต์วิดีโอ 02
+              </h3>
+
               <p>Visual Storytelling · 2026</p>
             </div>
+
             <span>02</span>
           </div>
 
@@ -102,28 +188,55 @@
 
     </section>
 
-    <!-- Contact -->
-    <section class="contact section">
 
-      <p class="eyebrow">HAVE A PROJECT?</p>
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
 
-      <h2>
-        Let's create<br>
-        something meaningful.
+      <p class="eyebrow">02 — GET IN TOUCH</p>
+
+      <h2
+        data-th="มีโปรเจกต์ในใจไหม?"
+        data-en="Have a project?">
+        มีโปรเจกต์ในใจไหม?
       </h2>
 
       <a class="contact-email"
-         href="mailto:Lonkom453@gmail.com">
-        Get in touch ↗
+        href="mailto:Lonkom453@gmail.com">
+        Lonkom453@gmail.com ↗
       </a>
+
+      <div class="social-links">
+
+        <a href="https://www.instagram.com/kxrto.jpg/"
+          target="_blank"
+          rel="noopener noreferrer">
+          Instagram ↗
+        </a>
+
+      </div>
 
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
   <footer>
+
     <span>© 2026 KXRTOZX</span>
-    <span>VIDEO PORTFOLIO</span>
+
+    <span
+      data-th="สร้างด้วยความตั้งใจ"
+      data-en="Made with intention">
+      สร้างด้วยความตั้งใจ
+    </span>
+
+    <a href="#home"
+      data-th="กลับด้านบน ↑"
+      data-en="BACK TO TOP ↑">
+      กลับด้านบน ↑
+    </a>
+
   </footer>
 
 </body>
