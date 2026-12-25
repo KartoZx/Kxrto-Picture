@@ -479,3 +479,15 @@ img {
 .site-header.nav-hidden {
   transform: translateY(-100%);
 }
+.site-header {
+  transition: transform 0.3s ease;
+  z-index: 1000;
+}
+
+.site-header.nav-hidden {
+  transform: translateY(-100%);
+}
+
+.site-header:focus-within {
+  transform: translateY(0);
+}
