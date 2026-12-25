@@ -63,3 +63,23 @@ if (heroVideo) {
     });
   });
 }
+
+let lastScrollY = window.scrollY;
+
+window.addEventListener("scroll", () => {
+  const header = document.querySelector(".site-header");
+
+  if (!header) return;
+
+  const currentScrollY = window.scrollY;
+
+  if (currentScrollY <= 50) {
+    header.classList.remove("nav-hidden");
+  } else if (currentScrollY > lastScrollY + 5) {
+    header.classList.add("nav-hidden");
+  } else if (currentScrollY < lastScrollY - 5) {
+    header.classList.remove("nav-hidden");
+  }
+
+  lastScrollY = currentScrollY;
+}, { passive: true });
