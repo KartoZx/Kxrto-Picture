@@ -63,38 +63,23 @@ if (heroVideo) {
     });
   });
 }
+const navbar = document.querySelector(".site-header");
 
+if (navbar) {
+  const threshold = 8;
+  let lastY = window.scrollY;
 
-let lastScrollY = window.scrollY;
-let ticking = false;
+  window.addEventListener("scroll", () => {
+    const y = Math.max(window.scrollY, 0);
 
-window.addEventListener("scroll", () => {
-  if (ticking) return;
-
-  ticking = true;
-
-  requestAnimationFrame(() => {
-    const header = document.querySelector(".site-header");
-
-    if (header) {
-      const currentScrollY = window.scrollY;
-      const difference = currentScrollY - lastScrollY;
-
-      if (currentScrollY <= 50) {
-        header.classList.remove("nav-hidden");
-      } 
-      else if (difference > 5) {
-        // เลื่อนลง: ซ่อน Navbar
-        header.classList.add("nav-hidden");
-      } 
-      else if (difference < -5) {
-        // เลื่อนขึ้น: แสดง Navbar
-        header.classList.remove("nav-hidden");
-      }
-
-      lastScrollY = currentScrollY;
+    if (y <= navbar.offsetHeight) {
+      navbar.classList.remove("nav-hidden");
+    } else if (Math.abs(y - lastY) < threshold) {
+      return;
+    } else {
+      navbar.classList.toggle("nav-hidden", y > lastY);
     }
 
-    ticking = false;
-  });
-}, { passive: true });
+    lastY = y;
+  }, { passive: true });
+}
